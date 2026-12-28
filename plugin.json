@@ -1,7 +1,7 @@
-{
+﻿{
   "id": "weather",
   "name": "Погода",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Погода сейчас и на три дня по Open-Meteo, без ключей. «Джарвис, какая погода?», «погода завтра», «нужен ли зонт».",
   "author": "YaJarvis",
   "homepage": "https://github.com/newfpv/yajarvis-plugin-weather",
